@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+*.sqlite
+*.sqlite3
+backups/
+documents/
+client_data/
+build/
+dist/
+*.spec
+.env
